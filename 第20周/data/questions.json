@@ -1,0 +1,8 @@
+[
+  {"id": 1, "text": "Solve a difficult math equation", "category": "Math"},
+  {"id": 2, "text": "Write Python code for a loop", "category": "Coding"},
+  {"id": 3, "text": "Improve my English grammar", "category": "English"},
+  {"id": 4, "text": "Calculate the derivative of a function", "category": "Math"},
+  {"id": 5, "text": "Debug this Python function", "category": "Coding"},
+  {"id": 6, "text": "Write an essay with better vocabulary", "category": "English"}
+]

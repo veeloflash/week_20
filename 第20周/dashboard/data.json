@@ -1,0 +1,110 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "text": "Solve a difficult math equation",
+      "category": "Math"
+    },
+    {
+      "id": 2,
+      "text": "Write Python code for a loop",
+      "category": "Coding"
+    },
+    {
+      "id": 3,
+      "text": "Improve my English grammar",
+      "category": "English"
+    },
+    {
+      "id": 4,
+      "text": "Calculate the derivative of a function",
+      "category": "Math"
+    },
+    {
+      "id": 5,
+      "text": "Debug this Python function",
+      "category": "Coding"
+    },
+    {
+      "id": 6,
+      "text": "Write an essay with better vocabulary",
+      "category": "English"
+    }
+  ],
+  "labels": [
+    "Math",
+    "Coding",
+    "English",
+    "Math",
+    "Coding",
+    "English"
+  ],
+  "summary": {
+    "question_count": 6,
+    "label_distribution": {
+      "Math": 2,
+      "Coding": 2,
+      "English": 2
+    }
+  },
+  "metrics": {
+    "knn": {
+      "accuracy": 0.6667,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667
+    },
+    "logistic": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "confusion": {
+    "knn": {
+      "tp": 2,
+      "tn": 2,
+      "fp": 2,
+      "fn": 0
+    },
+    "logistic": {
+      "tp": 2,
+      "tn": 4,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "error_analysis": {
+    "knn": [
+      {
+        "index": "2",
+        "actual": "English",
+        "predicted": "Math"
+      },
+      {
+        "index": "5",
+        "actual": "English",
+        "predicted": "Math"
+      }
+    ],
+    "logistic": []
+  },
+  "security": {
+    "source": "Synthetic question set for learning demonstrations",
+    "risk": "Low",
+    "pollution_points": [
+      "Manual label noise can bias the learning signal",
+      "Inconsistent wording may weaken similarity matching",
+      "Limited sample size can overfit the models"
+    ],
+    "protection_steps": [
+      "Validate labels before training",
+      "Use consistent question formatting",
+      "Split data into train and test sets",
+      "Review model output manually"
+    ],
+    "question_count": 6,
+    "label_count": 6
+  }
+}

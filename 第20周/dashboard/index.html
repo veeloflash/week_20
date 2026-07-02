@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Learning Companion Platform V2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Learning Companion Platform V2</h1>
+    <p>Compare KNN and Logistic models with interactive analytics.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Model Comparison</h2>
+      <div class="buttons">
+        <button class="toggle-button" data-target="strengths">View Strengths</button>
+        <button class="toggle-button" data-target="weaknesses">View Weaknesses</button>
+        <button class="toggle-button" data-target="results">View Results</button>
+      </div>
+      <div id="strengths" class="collapse-section">
+        <h3>Strengths</h3>
+        <ul>
+          <li><strong>KNN:</strong> Simple and intuitive for similarity-based questions.</li>
+          <li><strong>Logistic:</strong> Fast and interpretable for label scoring.</li>
+        </ul>
+      </div>
+      <div id="weaknesses" class="collapse-section">
+        <h3>Weaknesses</h3>
+        <ul>
+          <li><strong>KNN:</strong> Sensitive to noisy or sparse data.</li>
+          <li><strong>Logistic:</strong> Depends on hand-crafted word cues.</li>
+        </ul>
+      </div>
+      <div id="results" class="collapse-section">
+        <h3>Results</h3>
+        <div id="metrics"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Learning Statistics</h2>
+      <div id="distribution"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Error Analysis</h2>
+      <div id="error-analysis"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Security Analysis</h2>
+      <div id="security"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
